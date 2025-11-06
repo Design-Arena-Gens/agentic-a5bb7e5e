@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg-gradient-start: #0b1026;
+  --bg-gradient-end: #180b2b;
+}
+
+body {
+  @apply bg-gradient-to-b from-[#0b1026] to-[#180b2b] text-white min-h-screen;
+  font-family: var(--font-body, 'Inter'), system-ui;
+}
+
+canvas {
+  touch-action: none;
+}
+
+.fade-in {
+  animation: fadeIn 1.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
